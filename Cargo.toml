@@ -1,0 +1,8 @@
+[package]
+name = "VCUSimulator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.31"
+peak-can = "0.2.0"
